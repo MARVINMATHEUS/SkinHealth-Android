@@ -1,0 +1,33 @@
+# Arquivos de aplicativo compilados
+*.apk
+*.aab
+*.ap_
+*.class
+*.dex
+
+# Pastas do Gradle e de Build
+.gradle/
+build/
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Arquivos de propriedades locais (contêm senhas e caminhos do seu PC)
+local.properties
+gradle.properties
+
+# Configurações de IDE
+.idea/
+.vscode/
+*.iml
+
+# Chaves de segurança e assinaturas
+*.jks
+*.keystore
+*.pk8
+*.pem
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
